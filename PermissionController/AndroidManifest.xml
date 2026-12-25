@@ -76,14 +76,14 @@
 
     <application android:name="com.android.permissioncontroller.PermissionControllerApplication"
             android:label="@string/app_name"
-            android:icon="@drawable/ic_permission_controller_app_icon"
+            android:icon="@mipmap/hiru_ic_launcher"
             android:allowBackup="false"
             android:allowClearUserData="false"
             android:supportsRtl="true"
             android:defaultToDeviceProtectedStorage="true"
             android:forceQueryable="true"
             android:directBootAware="true"
-            android:theme="@style/FilterTouches">
+            android:theme="@style/FilterTouches" tools:replace="android:icon">
 
         <receiver android:name="com.android.permissioncontroller.permission.service.LocationAccessCheck$SetupPeriodicBackgroundLocationAccessCheck"
                   android:exported="true">
